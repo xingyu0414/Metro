@@ -15,7 +15,7 @@ Minecraft 1.21.11 Fabric **服务端**地铁广播模组：是Metro插件的fabr
 
 ## 安装与快速上手
 
-详见[安装Wiki](https://github.com/xingyu0414/Metro/wiki/%E5%AE%89%E8%A3%85%E5%92%8C%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B))
+详见[安装Wiki](https://github.com/xingyu0414/Metro/wiki/%E5%AE%89%E8%A3%85%E5%92%8C%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B)
 
 ## 命令
 
